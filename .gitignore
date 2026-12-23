@@ -1,1 +1,4 @@
-testbed/ 
+testbed/
+.venv/
+__pycache__/
+.env
